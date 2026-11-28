@@ -1,0 +1,41 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "External refs", "version": "1.0" },
+  "paths": {
+    "/pets": {
+      "get": {
+        "summary": "List pets",
+        "parameters": [
+          { "$ref": "common.json#/components/parameters/limit" },
+          { "name": "q", "in": "query", "schema": { "type": "string" } }
+        ],
+        "responses": {
+          "200": {
+            "description": "The pets",
+            "content": {
+              "application/json": {
+                "schema": { "type": "array", "items": { "$ref": "other.yaml#/components/schemas/Pet" } }
+              }
+            }
+          },
+          "404": { "$ref": "common.json#/components/responses/NotFound" }
+        }
+      },
+      "post": {
+        "summary": "Add a pet",
+        "requestBody": {
+          "content": {
+            "application/json": { "schema": { "$ref": "other.yaml#/components/schemas/Pet" } }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Missing" } } }
+          }
+        }
+      }
+    }
+  },
+  "components": { "schemas": {} }
+}

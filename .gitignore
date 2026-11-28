@@ -1,0 +1,28 @@
+*.class
+*.tasty
+*.log
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+
+# build output
+out/
+.scala-build/
+
+# IDE / build server
+.bsp/
+.metals/
+.bloop/
+.idea/
+.vscode/
+
+# Scala Native artefacts
+*.o
+*.ll
+# the linked binary at the root, but not the owl/ source directory
+/owl
+!/owl/
+native/
+
+# generated API docs
+/*-api.md

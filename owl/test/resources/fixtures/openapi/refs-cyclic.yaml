@@ -1,0 +1,52 @@
+openapi: 3.0.3
+info:
+  title: Cyclic refs
+  version: '1'
+paths:
+  /tree:
+    get:
+      summary: The whole tree
+      responses:
+        '200':
+          description: The root node
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Node'
+  /pair:
+    get:
+      summary: Mutually recursive schemas
+      responses:
+        '200':
+          description: An A
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/A'
+components:
+  schemas:
+    Node:
+      type: object
+      properties:
+        value:
+          type: string
+        parent:
+          $ref: '#/components/schemas/Node'
+        children:
+          type: array
+          items:
+            $ref: '#/components/schemas/Node'
+    A:
+      type: object
+      properties:
+        name:
+          type: string
+        b:
+          $ref: '#/components/schemas/B'
+    B:
+      type: object
+      properties:
+        count:
+          type: integer
+        a:
+          $ref: '#/components/schemas/A'

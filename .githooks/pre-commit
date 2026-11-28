@@ -1,0 +1,13 @@
+#!/bin/sh
+# Rejects the commit when Scala sources are not formatted.
+# Enable with: git config core.hooksPath .githooks
+
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+if ! ./mill mill.scalalib.scalafmt.ScalafmtModule/checkFormatAll __.sources; then
+  echo >&2 ""
+  echo >&2 "pre-commit: formatting check failed. Run:"
+  echo >&2 "  ./mill mill.scalalib.scalafmt.ScalafmtModule/reformatAll __.sources"
+  echo >&2 "then stage the changes and commit again."
+  exit 1
+fi
