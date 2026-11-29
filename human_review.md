@@ -1,0 +1,10 @@
+# Human Review
+
+# What maybe changed in the future
+
+- American English instead of beautiful British English (since it's more common in software engineering)
+- The features are ordered: Files, Network, Processes, REST. I think Files, Processes, Network, Rest may be the more natural order.
+- Think about it: postpone deletion with 'd', so that the delete script is written when cli is closed, allow unmark of deletions. 
+- Think about it: maybe also support macOS
+- Remove notes like: Ctrl+1…Ctrl+4 are not used, because most terminals send no distinct code for Ctrl+digit.
+- Update Scala and Scala Native versions
