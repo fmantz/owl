@@ -1,3 +1,6 @@
+// Created by Claude Code
+// Checked by Florian Mantz
+//
 // sttp binds curl_multi_poll without @blocking, and waits in it for up to a second at a time. The garbage collector
 // stops all threads and waits for every thread inside a foreign call that is not @blocking, so each collection would
 // freeze the UI for that long while a request waits for its server. build.mill links this file with

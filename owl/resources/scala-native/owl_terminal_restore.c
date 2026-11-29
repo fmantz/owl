@@ -1,3 +1,7 @@
+// Created by Claude Code
+// Checked by Florian Mantz
+// note: not completely understood, but does not seem to make any harm
+//
 // The signal handlers of owl: the last way back to a usable terminal, for the deaths that skip the `finally` of
 // TerminalSession.run: a runtime that calls exit, e.g. when the heap is full, and the crash signals; and the handlers of
 // SIGWINCH, SIGTSTP, SIGCONT and the signals that ask to end the process. This is C because a handler can run in the

@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.app
 
 /** A message of a feature, e.g. the result of one of its jobs. Each feature defines `enum XxxMsg extends FeatureMsg`.
