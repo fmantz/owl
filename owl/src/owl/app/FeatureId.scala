@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.app
 
 /** The four features of owl, in menu order. `number` is the `Alt+n` key, `cliName` the `--feature` value. */
