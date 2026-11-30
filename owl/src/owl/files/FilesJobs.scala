@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.files
 
 import owl.app.{FeatureMsg, JobContext}

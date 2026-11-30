@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.files
 
 /** The type of a directory entry as `lstat` sees it, so a symlink is never followed. */
