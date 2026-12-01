@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.net
 
 /** An IPv4 subnet such as `192.168.1.0/24`. The host bits of `network` are always zero. */

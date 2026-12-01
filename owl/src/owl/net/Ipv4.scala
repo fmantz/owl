@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.net
 
 /** An IPv4 address as its 32 bits; the first octet is the most significant byte. */
