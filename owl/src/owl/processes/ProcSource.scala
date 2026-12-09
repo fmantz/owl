@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.processes
 
 import java.nio.file.{AccessDeniedException, FileSystemException, NoSuchFileException}

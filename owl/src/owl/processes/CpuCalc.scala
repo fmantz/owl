@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.processes
 
 /** How busy core `core` was over the last interval, in percent. */

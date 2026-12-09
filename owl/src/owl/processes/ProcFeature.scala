@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.processes
 
 import owl.app.{Binding, Cmd, FeatureId, FeatureModule, FeatureMsg, JobContext, JobFailed, MenuRow, UiContext, Update}

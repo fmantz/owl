@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.processes
 
 import scala.collection.immutable.ArraySeq
