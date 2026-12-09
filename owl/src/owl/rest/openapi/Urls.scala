@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.rest.openapi
 
 /** Minimal URL handling for spec servers: no percent-decoding, no normalisation beyond trailing slashes. */

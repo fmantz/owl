@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.rest.openapi
 
 /** JSON text of bounded length. [[Refs.resolve]] shares one value between all uses of a ref, so a value of a resolved
