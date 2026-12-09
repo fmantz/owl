@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.rest
 
 import owl.rest.openapi.{ApiSpec, Endpoint, Examples, JsonText, Param, RequestBody}
