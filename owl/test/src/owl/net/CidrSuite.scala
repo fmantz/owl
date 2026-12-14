@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.net
 
 class CidrSuite extends munit.FunSuite:
