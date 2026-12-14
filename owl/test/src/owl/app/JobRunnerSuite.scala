@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.app
 
 import java.util.concurrent.{CountDownLatch, LinkedBlockingQueue, TimeUnit}

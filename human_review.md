@@ -12,5 +12,6 @@
 - PlaceholderFeature is not needed, should we keep it? It may be helpful, when extending the app.
 - Change command line option parsing either to FastParse or MainArgs from https://github.com/com-lihaoyi?
 - Do I the Posix complaint methods like 'createFile', 'appendFile' really? Can I not use the standard scala methods?
+- Is AppUpdateSuite not only testing test classes?
 - 
 
