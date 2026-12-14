@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui
 
 /** ANSI escape sequences, and the frame writer that turns screen buffers into terminal output. */

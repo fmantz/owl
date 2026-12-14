@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui
 
 /** The semantic colour roles of spec §1.4. UI code picks a role; only [[Theme]] knows the colours. */

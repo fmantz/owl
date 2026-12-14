@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui
 
 /** A pure decoder from raw terminal input bytes to [[Key]]s.

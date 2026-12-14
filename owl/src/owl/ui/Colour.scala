@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui
 
 /** One colour in all three terminal colour modes: `rgb` (0xRRGGBB) for true colour, an xterm 256-colour index and a

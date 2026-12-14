@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui
 
 /** A screen rectangle: top-left corner `(x, y)`, width `w` and height `h` in cells. Helpers never return negative
