@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.util
 
 /** Text helpers for drawing. Widths count cells as the screen buffer does: two for a wide character (CJK, emoji), one

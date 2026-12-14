@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.util
 
 /** Number formatting for the UI. It never uses the default Locale, so output is the same everywhere. Non-finite inputs
