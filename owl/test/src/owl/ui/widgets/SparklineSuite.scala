@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui.widgets
 
 class SparklineSuite extends munit.FunSuite:

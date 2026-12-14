@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui.widgets
 
 import owl.ui.{Key, Rect, Role, ScreenBuffer, Theme}
