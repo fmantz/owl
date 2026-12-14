@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui
 
 import java.nio.charset.StandardCharsets.UTF_8

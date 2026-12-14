@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.util
 
 class UnitsSuite extends munit.FunSuite:
