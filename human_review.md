@@ -1,6 +1,6 @@
 # Human Review
 
-# What maybe changed in the future
+## What maybe changed in the future
 
 - American English instead of beautiful British English (since it's more common in software engineering)
 - The features are ordered: Files, Network, Processes, REST. I think Files, Processes, Network, Rest may be the more natural order.
@@ -13,5 +13,5 @@
 - Change command line option parsing either to FastParse or MainArgs from https://github.com/com-lihaoyi?
 - Do I the Posix complaint methods like 'createFile', 'appendFile' really? Can I not use the standard scala methods?
 - Is AppUpdateSuite not only testing test classes?
-- 
+
 
