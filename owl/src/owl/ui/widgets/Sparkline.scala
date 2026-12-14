@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui.widgets
 
 /** One-row charts of a series with the block characters `▁▂▃▄▅▆▇█`. */

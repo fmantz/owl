@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui.widgets
 
 /** A one-cell activity indicator that turns once per tick. */

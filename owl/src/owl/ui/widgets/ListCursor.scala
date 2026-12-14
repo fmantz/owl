@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.ui.widgets
 
 /** The selection in a scrolling list: `selected` is the selected index, `offset` the index shown in the top row.
