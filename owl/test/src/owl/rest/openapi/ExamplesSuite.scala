@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.rest.openapi
 
 class ExamplesSuite extends munit.FunSuite:

@@ -1,3 +1,5 @@
+// Created by Claude Code
+// Checked by Florian Mantz
 package owl.rest.openapi
 
 class SpecLoaderSuite extends munit.FunSuite:
