@@ -18,6 +18,11 @@ owl is written in Scala 3 and compiled to a single native binary with Scala Nati
 current situation is always shown in the menu bar at the bottom, and `F1` lists them all. The full specification is
 in [spec.md](spec.md).
 
+**ℹ️ Note:**
+This is a pet project to explore AI, and it's the first time I've used AI agents (Claude Code) to build something. 
+I've read through all the code to make sure it doesn't do any serious harm, though I can't take responsibility if 
+I missed something.
+
 ## Prerequisites
 
 Build:
