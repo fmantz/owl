@@ -178,6 +178,8 @@ While the help overlay is open:
 
 ### Files
 
+<img src="screenshots/files02.png" alt="screenshot files" width="600">
+
 | Key                    | Action                                                                                      |
 |------------------------|---------------------------------------------------------------------------------------------|
 | `Enter`                | Open the directory (on `..` go to the parent)                                               |
@@ -226,6 +228,8 @@ Review the script, and check for mounts below the listed directories, before you
 empty a mount added after `d`. [spec.md](spec.md) §2 has the rules for the location, quoting, mount points and editing.
 
 ### Network
+
+<img src="screenshots/network01.png" alt="screenshot network" width="600">
 
 | Key           | Action                                                                          |
 |---------------|---------------------------------------------------------------------------------|
@@ -304,6 +308,8 @@ are shown with the service name from this table, e.g. `22/ssh`.
 
 ### Processes
 
+<img src="screenshots/processes01.png" alt="screenshot processes" width="600">
+
 Process list:
 
 | Key            | Action                                                          |
@@ -348,6 +354,8 @@ Signal confirmation, e.g. `Send SIGTERM to 1234 (nginx)?`:
   signal.
 
 ### REST
+
+<img src="screenshots/rest02.png" alt="screenshot rest" width="600">
 
 Discovery, the endpoint tree, the request editor and the response pane all offer these keys:
 
